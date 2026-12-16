@@ -1,5 +1,7 @@
 # Mock Drydock
 
+<a href="#contributors"><img src="https://img.shields.io/badge/all_contributors-0-orange.svg?style=flat-square" alt="All Contributors"></a>
+
 A fake drydock for tests, demos, and UI development. It pretends to provision VMs and records them in a local JSON state file, so HarborMaster's orchestration (deploy/delete/power flows, jobs, status mirroring, UI) can be exercised without any infrastructure.
 
 > **Note:** guest provisioning (SSH, kubeadm) intentionally cannot work — the mock has no real machines. Deploy jobs will fail at the guest-preparation stage; power/delete/cleanup paths and the whole HarborMaster control flow around them work fully.
@@ -35,3 +37,16 @@ Additional field: `maxConcurrentVMOperations` (host-level concurrency cap for VM
 - **DeleteVM** removes the entry (idempotent).
 
 State is persisted across plugin process restarts, so the host's per-job plugin launches see a consistent inventory.
+
+
+## Contributors
+
+<!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
+<!-- prettier-ignore-start -->
+<!-- markdownlint-disable -->
+<!-- markdownlint-restore -->
+<!-- prettier-ignore-end -->
+
+<!-- ALL-CONTRIBUTORS-LIST:END -->
+
+This project follows the [all-contributors](https://github.com/all-contributors/all-contributors) specification. Contributions of any kind welcome!
